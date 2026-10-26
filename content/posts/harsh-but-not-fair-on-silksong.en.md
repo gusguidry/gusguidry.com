@@ -3,7 +3,8 @@ slug: harsh-but-not-fair
 aliases:
   - "/posts/harsh-but-not-fair-on-silksong/"
 date: 2026-10-09
-description: "Hollow Knight was harsh but fair. Silksong is just harsh. An interim report from halfway through a 100% run, on runbacks, trap benches, and a game that forgot the ordinary player."
+description: "Hollow Knight was harsh but fair. Silksong is just harsh. A report from a 100% run, begun at the halfway mark and finished after 53 hours, on runbacks, trap benches, hidden damage modifiers, and a game that forgot the ordinary player."
+lastmod: 2026-10-26
 draft: false
 title: "Harsh, But Not Fair: On Silksong"
 categories:
@@ -23,6 +24,8 @@ Hollow Knight was harsh but fair. Silksong, its long-awaited and long-delayed su
 Let the record show, before the apologists assemble, that I knew what I was buying. One does not purchase a Team Cherry Metroidvania expecting a gentle stroll through a bug-themed petting zoo. One purchases it expecting to be beaten, repeatedly and with some enthusiasm. I accept the beating. What I do not accept is a beating administered by a referee who has quietly left the building.
 
 I am roughly halfway through the game, pursuing 100% completion before the first DLC arrives, and I have yet to see the credits. Consider this, then, an interim report from the trenches rather than a final verdict from the summit. The trenches, I assure you, are informative.
+
+*Update, October 26, 2026: I have now finished the game at 100%. The original report stands as written; the view from the summit is in the [postscript](#postscript-the-summit-such-as-it-is) at the end.*
 
 ## The Standard Hollow Knight Set
 
@@ -133,3 +136,70 @@ I will finish it. I am stubborn, the DLC is coming, and 100% completion does not
 I felt like a masochist for returning to Hollow Knight too, but it was a different kind of masochism. Hollow Knight was a hike up a mountain: hard, dangerous, beautiful, and when you reached the top and told people about it, they said "wow, I might try that someday." Silksong is walking barefoot across hot coals with no camera rolling, for no views and no reward, purely to say you did it. And when you tell people, the response is not admiration. It is "why the hell would you do that?"
 
 Hollow Knight I finished out of love. Silksong I am finishing out of spite.
+
+## Postscript: The Summit, Such As It Is
+
+*Added October 26, 2026.*
+
+![The Hollow Knight: Silksong title screen](/images/silksong-title-screen.jpg "The menu, on the evening I finished. I will not be pressing Start Game again.")
+
+It is done. Fifty-three hours, 100% completion, no mods, no rebalance patch, no difficulty dial, because Silksong does not offer one. Lost Lace is dead, the credits have rolled, and I have the achievement to prove it. Whether fifty-three hours is fast, slow or perfectly average, I could not tell you, and I have never cared less about a number in my life. (Steam will tell you eighty-eight. The other thirty-five were spent with the game paused and the controller on the desk while I walked the neighborhood contemplating my life.)
+
+The ending is lackluster. There is one moment near the very end, a cameo I will not spoil, that briefly made me feel something. It was the only time in the final stretch that the game reminded me why I had bought it.
+
+Everything above was written from the halfway mark. What follows is the view from the top.
+
+### Fully Upgraded, Still Weak
+
+By the end I had the finest needle in Pharloom, every silk spool, and every mask the game would give me. And for the first time, boss fights became merely difficult rather than miserable. I finally had room to breathe. Here is the catch: fully kitted out, Silksong plays roughly like *ordinary* Hollow Knight. The game is tuned as though you have found every hidden upgrade, which means the upgrades are not a reward. They are the entry fee.
+
+Even then, nearly everything still hits for two masks. A bind costs nine silk and returns three masks, while enemy attacks, and sometimes simply bumping into an enemy, take two. Everything is a rounding error. You take two hits, take two more, slap away until the spool reads nine, and bind. Then you do it again. I could not imagine finishing this game on six or seven masks. I needed all of them, and I still felt fragile.
+
+Silk skills remained display pieces to the very end. They cost four silk apiece, and one would think a maxed spool of eighteen would finally free you to use them. It does not. Hornet is floaty, enemies throw near-unavoidable combinations, and every point of silk spent on Pale Nails is a heal you will not have. You would have to be mad, or extraordinarily confident, to cast anything. Hollow Knight's spells were powerful enough to use on a whim. Silksong's are too expensive to be part of the game.
+
+Return to an early area with a maxed needle, and you will find that almost nothing dies in one strike. I can recall one or two, tiny forgettable creatures in Moss Grotto. The little ant soldiers still take three hits. A fully upgraded protagonist should cut through early enemies like wheat. Hornet saws at them.
+
+### The Numbers Behind the Feeling
+
+It turns out this is not merely my imagination. An r/HollowKnight user, who has since deleted their account, published [a thorough statistical comparison of the two games](https://www.reddit.com/r/HollowKnight/comments/1rantqu/silksong_final_analysis_with_community_feedback/). This was not a casual player. They had cleared Hollow Knight at 112% with the Embrace the Void ending, and finished Silksong three times, once on Steel Soul. The "skill issue" reply does not apply.
+
+Their findings, in brief:
+
+- **Bosses:** by their count, 46 of Silksong's 47 boss encounters can deal double damage, against roughly one in five in Hollow Knight.
+- **One-shots:** at maximum needle, about 15% of Silksong's enemies die in a single strike. In Hollow Knight, with the Pure Nail, the figure is about 65%.
+- **Hidden modifiers:** most enemies carry damage multipliers that shrink as your needle improves. A Thread Raker that should fall to three strikes of a maxed needle takes five.
+- **Healing:** filling the spool takes about twice as many hits as filling the Knight's soul vessel for a heal, and a hit mid-bind costs you all of it, not just what you spent.
+
+The hidden modifiers were news to me, and they explain a great deal. Every upgrade I paid for was quietly discounted at the point of sale. Knowing it makes the upgrades feel even emptier. The author's summary of the problem is the best I have read: Hollow Knight had tension and release, and Silksong is almost all tension. They were not asking for an easy game. They were asking for a fair one. So was I.
+
+### The Guide Is Not Optional
+
+A full 100% requires the hidden upgrades, and many of them are hidden in the most literal sense. Entire rooms sit behind curtains, bushes or cobwebs drawn exactly like the surrounding scenery. Hollow Knight would at least leave a breadcrumb: a cracked wall, a butterfly, a suspicious gap. Silksong leaves nothing. You leap into a spot you had no reason to suspect, or you never find it.
+
+Spikes, electricity and steam wait below drops you cannot see past, so the game teaches you where they are by hurting you. And much of Pharloom is dark enough that, at default brightness in an office with controlled lighting, I could barely see the floor. Practical advice, then, from one survivor to the next: turn the brightness up. Most of the YouTubers you will end up watching already have.
+
+Because the game assumes you own every upgrade, and hides those upgrades this thoroughly, a guide stops being a crutch and becomes a requirement. A blind 100% run would cost an absurd amount of free time. According to Steam, about 24% of players have collected every mask shard, and about 17% have earned 100% completion. Those two numbers are suspiciously close. I suspect that nearly everyone who goes looking for every mask shard has a map open on a second monitor, and once you have the map, you may as well finish the job. I certainly did.
+
+### The Oonga Boonga Doctrine
+
+For the final boss, and for several before it, I abandoned all pretense of the tactical, acrobatic play the community insists is Hornet's whole identity. The community has a name for what replaced it: the Oonga Boonga strategy, also known as the 2IQ build.
+
+Equip the Wanderer's Crest, the Weighted Belt, Magnetite Dice, Ascendant's Grip, Druid's Eyes, the Multibinder and the Injector Band. Then stand in front of the boss and hit it. Do not study its patterns. Do not dodge with any particular grace. Take your lumps, because Druid's Eyes pays you silk for every hit you take. Once you are down four masks, scramble up a wall to somewhere the boss cannot follow, bind it all back, and return to the slapping.
+
+It works. It is, in fact, how a great many players finish this game. And there is a lesson in that. Silksong's hardest fights are not most reliably won by mastering Hornet's elegant toolkit. They are won by switching off the part of your brain that wanted to.
+
+### The Shirt Is Already Ruined
+
+Somewhere around the fifth of more than twenty attempts at Groal the Great, the rage left me. What replaced it was worse: a slumped, quiet resignation. The game wanted to hurt me, and there was nothing I could say, do or cheese to make it stop. There is no safe word in Silksong.
+
+So why finish? There is a sketch from Million Dollar Extreme in which Erick Hayden spills a little coffee on his dress shirt. He looks down at the stain, and you can watch him come to a decision: the shirt is ruined anyway. He pours the rest of the cup, still steaming, down his chest. That was the back half of my run. The review was already negative, the time already spent, and the only thing left to protect was the principle of finishing honestly.
+
+Honestly, that is, with one exception, which I confessed above and will now formalize. I could not have finished this game without the Silksong Save N' Quit™, a trademarked and copyrighted technique of August Guidry. (Registration pending.)
+
+### Final Verdict
+
+Steam has asked me several times whether I would like to revise my review now that I have played many more hours. I would not. It stays negative, and now it carries the weight of 100% completion. I did not quit. I saw every corner of Pharloom, and that gives me some standing to say it plainly: buy Hollow Knight. Do not buy Silksong, unless you already know you want a game whose idea of reward is that it finally stops hurting you.
+
+Will I replay it? No. Perhaps if I lose a bet.
+
+Hollow Knight I finished out of love. Silksong I finished out of spite. Having reached the end, I still cannot tell you what point I was trying to prove.
