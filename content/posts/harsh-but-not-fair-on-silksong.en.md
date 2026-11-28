@@ -31,7 +31,7 @@ I am roughly halfway through the game, pursuing 100% completion before the first
 
 My first Hollow Knight run was entirely blind. No wiki, no guides, no YouTube, no whispered counsel from friends. It felt like an adventure in the old sense of the word: hard, occasionally humiliating, and enormously rewarding to finish.
 
-The difficulty in that game had a particular texture. A boss or a platforming gauntlet would provoke the time-honored reaction of "oh, fuck this," and yet one kept going, because one could see the path. It sucked, but it was achievable. When I failed, the failure was mine, and the game was careful never to let me believe otherwise. That is what fairness means in a hard game: punishment proportionate to the offense, and a clear route to acquittal.
+The difficulty in that game had a particular texture. A boss or a platforming gauntlet would provoke the time-honored reaction of "oh, to hell with this," and yet one kept going, because one could see the path. It sucked, but it was achievable. When I failed, the failure was mine, and the game was careful never to let me believe otherwise. That is what fairness means in a hard game: punishment proportionate to the offense, and a clear route to acquittal.
 
 ## The Arithmetic of Suffering
 
@@ -49,7 +49,7 @@ Worse, certain enemy-dense or platforming-heavy stretches practically demand tha
 
 ## Benches, Runbacks, and the Long Walk of Shame
 
-In Hollow Knight, bench placement was a language. A bench just ahead meant you were about to be in some deep shit, and the game was kind enough to warn you. Only two or three runbacks were truly atrocious, and even those came with a remedy: the Dreamgate, set with the Dream Nail, let you warp back to the doorstep of fights like Soul Master or the Traitor Lord without the trek.
+In Hollow Knight, bench placement was a language. A bench just ahead meant you were about to be in serious trouble, and the game was kind enough to warn you. Only two or three runbacks were truly atrocious, and even those came with a remedy: the Dreamgate, set with the Dream Nail, let you warp back to the doorstep of fights like Soul Master or the Traitor Lord without the trek.
 
 Silksong has no such mercy. Benches sit far from the places you are most likely to die, and the walk back is long enough to reflect on every choice that brought you there. Areas like Sinner's Road and Bilewater seem built expressly to troll you, and in Silksong the trolling is no longer the exception. It is the policy.
 
@@ -61,7 +61,7 @@ Once, I found a bench that kills you for sitting on it: a trap bench, which must
 
 In fairness to Team Cherry, the bosses themselves are not the problem. They are harder than Hollow Knight's, considerably so. I have died to ordinary Silksong bosses about as many times as I died to Grimm, one of the first game's genuinely brutal fights. Not even his Nightmare King form, which I also beat, but the original. In Silksong, nearly every boss sits at that altitude. But none of the ones I have faced has been unfair. Hard, yes. Cheap, no.
 
-What spoils them is the runback. Hollow Knight usually kept a bench near the arena, so you could size up a boss, conclude "all right, I can beat this, it'll just take time," and get to work. In Silksong, a nearby bench is the rare exception. The usual arrangement is a platforming section between you and the fight, which you must clear without taking a single hit, because one lost mask on the way in can be the difference between victory and another long walk. So the cycle becomes: die, walk, get clipped, die, walk again. By the tenth trip the reaction is no longer "I can do this." It is "man, fuck this."
+What spoils them is the runback. Hollow Knight usually kept a bench near the arena, so you could size up a boss, conclude "all right, I can beat this, it'll just take time," and get to work. In Silksong, a nearby bench is the rare exception. The usual arrangement is a platforming section between you and the fight, which you must clear without taking a single hit, because one lost mask on the way in can be the difference between victory and another long walk. So the cycle becomes: die, walk, get clipped, die, walk again. By the tenth trip the reaction is no longer "I can do this." It is "man, forget this."
 
 The fights themselves are long, too. Played well, a Silksong boss takes five or six minutes, the cost of a protagonist who still hits like she is underpowered. Five minutes sounds modest until you put it in sequence: the runback, four minutes of fighting, death, the runback, four minutes of fighting, death. That is not a challenge. It is a humiliation ritual.
 

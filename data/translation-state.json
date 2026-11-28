@@ -5,16 +5,15 @@
       "translated_at": "2026-10-11T19:05:48-05:00"
     },
     "harsh-but-not-fair-on-silksong": {
-      "source_sha256": "5df730d579d52017297cf97aa7884c0e69115fba51b5437b9645bf99b20a286a",
-      "translated_at": "2026-10-19T11:22:29+00:00",
-      "note": "verified in sync with current English; no retranslation needed"
+      "source_sha256": "e8fa51f116e9ff73c33fb9ccf8c791dc2d37b3c969cef54184b42a9ac706fcf8",
+      "translated_at": "2026-11-02T12:09:26+00:00"
     },
     "meat-is-mid": {
-      "source_sha256": "36a0f390bca2e83932bdfae9ac6fea786de70f0d8cae704634072d9aedc32a11",
+      "source_sha256": "2e032026973cb61cc07ae3c4a77a4cc3cd97e5cb56f32b505e226dc001d55fef",
       "translated_at": "2026-10-18T12:49:56+00:00"
     },
     "read-the-book-first-read-the-manga-first-i-dont-make-the-rules": {
-      "source_sha256": "2f5075dce172b869ba39e3b31f0d5415f945f3d3b24d60b34e114d1cd7602153",
+      "source_sha256": "2da11a42da263a2f383e412743a5418a2b97e9fe4d547fd73e1818dd0f28fe5f",
       "translated_at": "2026-10-11T19:05:48-05:00"
     },
     "rimworld-2-is-coming-probably": {
@@ -50,6 +49,46 @@
     "categories/food/_index.en.md": {
       "source_sha256": "5f62a310d9ea2afc4bc3ee387f13ec56f80d50b48f666be6b0f4e30dd2d522dc",
       "translated_at": "2026-10-19T11:22:29+00:00"
+    },
+    "categories/history/_index.en.md": {
+      "source_sha256": "9a50dcc3a966b35bb1fdedd957f5807bd2f362240484d88f6e5409ad6c80063c",
+      "translated_at": "2026-10-26T13:22:14+00:00"
+    },
+    "categories/japanese/_index.en.md": {
+      "source_sha256": "6a3baf4a39f1b0bde5e3e4aa77989a43967bf2c74f65ee4c7efb8626b2149bd5",
+      "translated_at": "2026-10-26T13:22:14+00:00"
+    },
+    "categories/literature/_index.en.md": {
+      "source_sha256": "7de27c5de056e4550b76e134b8ba0c420026bc5eb624fbe542b963fde15a1b23",
+      "translated_at": "2026-11-02T12:09:26+00:00"
+    },
+    "categories/misc/_index.en.md": {
+      "source_sha256": "f8d6a2a101315dee9f626a8784ff2292a7329568a7cf9345ef70df84126c7a4e",
+      "translated_at": "2026-11-02T12:09:26+00:00"
+    },
+    "categories/outdoors/_index.en.md": {
+      "source_sha256": "819a7177cefba55ea4af65e1578009a6b72edbc5bad36383bd789fbf0d8bf6b1",
+      "translated_at": "2026-11-09T16:30:08+00:00"
+    },
+    "categories/religion/_index.en.md": {
+      "source_sha256": "7f27f6545b673c6bb6867cde0e01247a18c448f1c8bd65661f0273b1bb1bb458",
+      "translated_at": "2026-11-09T16:30:08+00:00"
+    },
+    "categories/technology/_index.en.md": {
+      "source_sha256": "5c879e76eaf1677fcd42c13f0b4a49b533a2f85db3fbb012b3b17c1928dcabb8",
+      "translated_at": "2026-11-16T13:32:19+00:00"
+    },
+    "categories/travel/_index.en.md": {
+      "source_sha256": "0391d8b66111a7c693edf637e26c37d8333c213d4dc4cf42fbfc5d39a83db6d1",
+      "translated_at": "2026-11-16T13:32:19+00:00"
+    },
+    "categories/videogames/_index.en.md": {
+      "source_sha256": "b476d066da87d5871314e7209adebb94c1d78e77fe1c7f6edaaeb1038c428a5b",
+      "translated_at": "2026-11-23T13:15:50+00:00"
+    },
+    "categories/weapons/_index.en.md": {
+      "source_sha256": "067e60deeabdceb5a65386558fccf0de9386e9117dfbc9643d434922cef07b62",
+      "translated_at": "2026-11-23T13:15:50+00:00"
     },
     "colophon.en.md": {
       "source_sha256": "916aff4d118ba05a17d12f58dabecae265629ec040cdbddfb1bfbd13c4cbae34",

@@ -43,11 +43,11 @@
   {{ with index $sectionPages (sub (len $sectionPages) 1) }}
   <a class="post-nav-btn" href="{{ .RelPermalink }}" title="First: {{ .Title }}">«</a>
   {{ end }}
-  {{ with .NextInSection }}
+  {{ with .PrevInSection }}
   <a class="post-nav-btn" href="{{ .RelPermalink }}" title="{{ .Title }}">‹ {{ T "Prev" | title }}</a>
   {{ end }}
   <button class="post-nav-btn post-nav-random" onclick="goRandom(this)" title="Random post">✦</button>
-  {{ with .PrevInSection }}
+  {{ with .NextInSection }}
   <a class="post-nav-btn" href="{{ .RelPermalink }}" title="{{ .Title }}">{{ T "Next" | title }} ›</a>
   {{ end }}
   {{ with index $sectionPages 0 }}
