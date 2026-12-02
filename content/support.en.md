@@ -1,6 +1,6 @@
 ---
 title: Support
-description: Referral links for things I actually use. Not tech support.
+description: Referral links for things I pay for. Not tech support.
 aliases:
   - referrals
   - refer

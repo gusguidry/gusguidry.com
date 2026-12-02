@@ -7,23 +7,23 @@ Sites I go back to.
 
 ## Blogs and Personal Sites
 
-- [Kottke](https://kottke.org) — The original link blogger, still going.
-- [Simon Willison](https://simonwillison.net) — Links and notes on AI, open source, and the web.
-- [Daring Fireball](https://daringfireball.net) — John Gruber on Apple, tech, and writing.
-- [NeoCities](https://neocities.org) — A revival of the personal web.
+- [Kottke](https://kottke.org) : The original link blog. Still going.
+- [Simon Willison](https://simonwillison.net) : AI, open source, and the web. Prolific.
+- [Daring Fireball](https://daringfireball.net) : Gruber on Apple. Opinions included.
+- [NeoCities](https://neocities.org) : GeoCities, minus the bankruptcy.
 
-## Tools I Actually Use
+## Tools
 
-- [Excalidraw](https://excalidraw.com) — Hand-drawn diagramming, no account needed.
-- [Coolors](https://coolors.co) — A fast color palette generator.
-- [Typescale](https://typescale.com) — Preview type scales before committing to one.
+- [Excalidraw](https://excalidraw.com) : Diagrams that look hand-drawn. No account.
+- [Coolors](https://coolors.co) : Color palettes, fast.
+- [Typescale](https://typescale.com) : Type scales, previewed before you commit.
 
 ## Interesting Corners of the Web
 
-- [The Pudding](https://pudding.cool) — Visual essays done right.
-- [Marginalia Search](https://search.marginalia.nu) — A search engine that favors the non-commercial web.
-- [Are.na](https://are.na) — Visual bookmarking, quieter than the rest.
+- [The Pudding](https://pudding.cool) : Visual essays. The good kind.
+- [Marginalia Search](https://search.marginalia.nu) : Search that favors the non-commercial web.
+- [Are.na](https://are.na) : Visual bookmarking. No feed, no noise.
 
 ## Reading
 
-- [Hacker News](https://news.ycombinator.com) — The best comment section on the internet (sometimes).
+- [Hacker News](https://news.ycombinator.com) : Best comment section on the internet. Some days.

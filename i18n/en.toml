@@ -16,7 +16,7 @@ license-code = "code"
 connect = "connect"
 contact = "contact"
 content = "content"
-cv = "cirriculum vitae"
+cv = "curriculum vitae"
 date = "date"
 memento-mori = "memento mori"
 donate = "donate"
@@ -87,7 +87,7 @@ cat-pol = "politics"
 cat-wg = "wallpapers"
 
 # Reply by email (end of posts)
-reply-prompt = "Thoughts, objections, corrections? Write to me:"
+reply-prompt = "Objections and corrections go here:"
 
 # Front page
 front-latest = "the latest"
@@ -97,8 +97,8 @@ front-all = "all posts"
 
 # Reading time (pluralized table must be last)
 [reading-time]
-one = "You should be able to read this in one minute"
-other = "You should be able to read this in {{ .Count }} minutes"
+one = "One-minute read"
+other = "{{ .Count }}-minute read"
 
 [word-count-unit]
 one = "word"
