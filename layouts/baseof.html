@@ -17,7 +17,5 @@
 		{{ partial "footer.html" . }}
 		{{ $navJs := resources.Get "js/navigation.js" | minify | fingerprint }}
 		<script src="{{ $navJs.Permalink }}" integrity="{{ $navJs.Data.Integrity }}" defer></script>
-		{{ $js := resources.Get "js/main.js" | minify | fingerprint }}
-		<script src="{{ $js.Permalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
 	</body>
 </html>

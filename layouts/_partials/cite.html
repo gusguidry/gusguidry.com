@@ -6,6 +6,7 @@
 {{- if not (findRE `[.!?]$` $title) -}}{{- $titleP = printf "%s." $title -}}{{- end -}}
 {{- $siteName := "Gus Guidry" -}}
 {{- $url := .Permalink -}}
+{{/* Build date as a no-JS fallback; cite.js swaps in the reader's date. */}}
 {{- $retrieved := now.Format "January 2, 2006" -}}
 {{- $retrievedISO := now.Format "2006-01-02" -}}
 
@@ -65,7 +66,7 @@
         </div>
       </div>
       <button class="cite-copy-btn" type="button">copy citation</button>
-      <p class="cite-note">Retrieved {{ $retrieved }}.</p>
+      <p class="cite-note">Retrieved <span class="cite-retrieved">{{ $retrieved }}</span>.</p>
     </div>
   </details>
 </section>
