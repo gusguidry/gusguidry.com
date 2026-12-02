@@ -6,16 +6,14 @@ name: Deploy site
 on:
   push:
     branches: [master]
+  pull_request: # build only, so a broken template fails the PR instead of the deploy
+    branches: [master]
   workflow_dispatch:
 
 permissions:
   contents: read
   pages: write
   id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: false
 
 jobs:
   build:
@@ -38,6 +36,7 @@ jobs:
         run: bun install --frozen-lockfile
 
       - uses: actions/configure-pages@v5
+        if: github.event_name != 'pull_request'
 
       - name: Build site
         run: hugo --gc --minify # baseURL comes from hugo.toml (https://gusguidry.com/)
@@ -46,11 +45,17 @@ jobs:
         run: bunx pagefind --site public
 
       - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
         with:
           path: ./public
 
   deploy:
+    if: github.event_name != 'pull_request'
     needs: build
+    # Lock on deploy only, so PR builds never queue behind (or bump) a pending deploy.
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     environment:
       name: github-pages

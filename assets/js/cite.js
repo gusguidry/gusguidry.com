@@ -60,6 +60,13 @@
   }
 
   function initCite(section) {
+    // The page is built ahead of time, so "retrieved" must be the reader's date, not the build's.
+    const now = new Date();
+    const retrieved = section.querySelector('.cite-retrieved');
+    if (retrieved) retrieved.textContent = now.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+    const bibtex = section.querySelector('.cite-code');
+    if (bibtex) bibtex.textContent = bibtex.textContent.replace(/urldate = \{[^}]*\}/, 'urldate = {' + now.toLocaleDateString('en-CA') + '}');
+
     const tabs = section.querySelectorAll('.cite-tab');
     const panels = section.querySelectorAll('.cite-panel');
     const copyBtn = section.querySelector('.cite-copy-btn');
