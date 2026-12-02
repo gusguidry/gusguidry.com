@@ -5,11 +5,11 @@ tags:
   - Uses
   - Equipment
 ---
-A "uses" page is a running list of the tools, gear, and equipment I actually use day-to-day — the kind of thing you'd share when someone asks "what's your setup?" It's a snapshot of what I've landed on after trying things, not a sponsored list.
+What I use. Nothing here is sponsored.
 
 ## Technology
 
-I travel a lot, so prefer hybrid work stations and thus, laptops over desktops. My setup involves hooking my laptops up to a docking station that has a larger monitor, dedicated keyboard, and mouse.
+Laptop on a dock: bigger monitor, keyboard, mouse.
 
 ### MacBook Air M2, 2022
 
@@ -42,9 +42,9 @@ I travel a lot, so prefer hybrid work stations and thus, laptops over desktops. 
 
 ## Fitness
 
-- Rogue Fitness 35 lb / 16 kg / 1 pood Rouge Kettlebell
-- Rogue Fitness 53 lb / 24 kg / 1.5 pood Rouge Kettlebell
-- Rogue Fitness 70 lb / 32 kg / 2 pood Rouge Kettlebell
+- Rogue Fitness 35 lb / 16 kg / 1 pood Rogue Kettlebell
+- Rogue Fitness 53 lb / 24 kg / 1.5 pood Rogue Kettlebell
+- Rogue Fitness 70 lb / 32 kg / 2 pood Rogue Kettlebell
 
 ## Food & Cooking
 

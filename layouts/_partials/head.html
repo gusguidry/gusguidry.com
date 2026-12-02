@@ -77,16 +77,10 @@
   <link rel="me" href="https://x.com/gusguidry">
   <link rel="author" href="/humans.txt">
 
-  <!--
-    Fonts — the one sanctioned indulgence. EB Garamond for running text,
-    Cormorant Garamond for the masthead and headings. Both carry true small
-    caps and old-style figures in their GSUB tables (see main.css features).
-    Served here from Google Fonts; to go fully self-hosted, drop the WOFF2
-    into /static/fonts and swap this link for @font-face. See README.
-  -->
+  <!-- Fonts: IBM Plex Sans for text, IBM Plex Mono for labels and code. -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,800;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 
 {{ $styles := resources.Get "css/main.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $styles.Permalink }}" integrity="{{ $styles.Data.Integrity }}" media="all">

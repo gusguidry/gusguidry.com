@@ -5,14 +5,15 @@
 
 {{ if not $isPage }}
 <div class="metadata">
-  <p class="meta-byline">by {{ with .Params.author }}{{ . }}{{ else }}<a href="{{ "/about/" | relLangURL }}">Gus Guidry</a>{{ end }}</p>
   <p class="meta-stats">
-    {{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.Format "2 January 2006" }}</time>{{ if ne (.Date.Format "2006-01-02") (.Lastmod.Format "2006-01-02") }}&thinsp;·&thinsp; revised <time datetime="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Lastmod.Format "2 January 2006" }}</time>{{ end }}&thinsp;·&thinsp; {{ end }}{{ T "reading-time" .ReadingTime }}&thinsp;·&thinsp; {{ .WordCount }} {{ T "word-count-unit" .WordCount }}
+    {{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.Format "2006.01.02" }}</time>{{ if ne (.Date.Format "2006-01-02") (.Lastmod.Format "2006-01-02") }} · revised <time datetime="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Lastmod.Format "2006.01.02" }}</time>{{ end }} · {{ end }}{{ .WordCount }} {{ T "word-count-unit" .WordCount }}{{ with .Params.author }} · by {{ . }}{{ end }}
   </p>
+  <p class="reading-time">{{ T "reading-time" .ReadingTime }}.</p>
   {{ if .Params.tags }}
   <p class="meta-tags">{{ range $i, $t := (.GetTerms "tags") }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}</p>
   {{ end }}
 </div>
+{{ with .Params.bluf | default .Description }}<p class="bluf"><span class="bluf-label">BLUF</span><span>{{ . }}</span></p>{{ end }}
 {{ end }}
 
 <!--Table of contents-->
@@ -41,17 +42,17 @@
 {{ $urls := slice }}{{ range $sectionPages }}{{ $urls = $urls | append .RelPermalink }}{{ end }}
 <nav class="post-nav" data-posts='{{ $urls | jsonify }}'>
   {{ with index $sectionPages (sub (len $sectionPages) 1) }}
-  <a class="post-nav-btn" href="{{ .RelPermalink }}" title="First: {{ .Title }}">«</a>
+  <a class="post-nav-btn" href="{{ .RelPermalink }}" title="First: {{ .Title }}">« {{ T "first" | title }}</a>
   {{ end }}
   {{ with .PrevInSection }}
   <a class="post-nav-btn" href="{{ .RelPermalink }}" title="{{ .Title }}">‹ {{ T "Prev" | title }}</a>
   {{ end }}
-  <button class="post-nav-btn post-nav-random" onclick="goRandom(this)" title="Random post">✦</button>
+  <button class="post-nav-btn post-nav-random" onclick="goRandom(this)" title="Random post">{{ T "random" | title }}</button>
   {{ with .NextInSection }}
   <a class="post-nav-btn" href="{{ .RelPermalink }}" title="{{ .Title }}">{{ T "Next" | title }} ›</a>
   {{ end }}
   {{ with index $sectionPages 0 }}
-  <a class="post-nav-btn" href="{{ .RelPermalink }}" title="Last: {{ .Title }}">»</a>
+  <a class="post-nav-btn" href="{{ .RelPermalink }}" title="Last: {{ .Title }}">{{ T "last" | title }} »</a>
   {{ end }}
 </nav>
 <script>

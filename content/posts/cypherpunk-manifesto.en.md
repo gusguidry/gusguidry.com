@@ -1,4 +1,5 @@
 ---
+bluf: "Eric Hughes, 1993. Reposted because it still holds."
 slug: cypherpunk-manifesto
 aliases:
   - "/posts/cypherpunk-manifesto/"

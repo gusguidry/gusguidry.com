@@ -3,7 +3,7 @@ title: Links
 description: Websites worth knowing about.
 ---
 
-A curated page of sites I find myself returning to or recommending. Inspired by the old-school tradition of the personal links page.
+Sites I go back to.
 
 ## Blogs and Personal Sites
 
@@ -27,4 +27,3 @@ A curated page of sites I find myself returning to or recommending. Inspired by 
 ## Reading
 
 - [Hacker News](https://news.ycombinator.com) — The best comment section on the internet (sometimes).
-- [Longform](https://longform.org) — Curated long-form journalism.

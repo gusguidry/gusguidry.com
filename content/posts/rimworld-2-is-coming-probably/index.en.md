@@ -1,4 +1,5 @@
 ---
+bluf: "Ludeon changed engines and shipped no DLC. RimWorld 2 is coming."
 slug: rimworld-2
 aliases:
   - "/posts/rimworld-2-is-coming-probably/"

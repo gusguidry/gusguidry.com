@@ -1,4 +1,5 @@
 ---
+bluf: "Hollow Knight was harsh but fair. Silksong is just harsh."
 slug: harsh-but-not-fair
 aliases:
   - "/posts/harsh-but-not-fair-on-silksong/"

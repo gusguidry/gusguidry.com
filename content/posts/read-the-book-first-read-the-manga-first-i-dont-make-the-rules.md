@@ -1,4 +1,5 @@
 ---
+bluf: "Read the source first. The excuses don't hold up."
 slug: read-the-book-first
 aliases:
   - "/posts/read-the-book-first-read-the-manga-first-i-dont-make-the-rules/"
