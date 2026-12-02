@@ -103,6 +103,10 @@
       "source_sha256": "ee117f946609e1f71ef73dd72bc2e69998f9d245a441ca1f0f12c5a08f1d3829",
       "translated_at": "2026-10-17T17:20:08-05:00"
     },
+    "latest.en.md": {
+      "source_sha256": "95bbc1dbf7ff9c96f759517285acc93afb205c3a56eb037c66f521daa7ac6d81",
+      "translated_at": "2026-11-30T13:10:25+00:00"
+    },
     "links.en.md": {
       "source_sha256": "ff49620cd8a7ea16cf99e5fb613078a5dc9817dca27cb8a3add17997d3b16173",
       "translated_at": "2026-10-19T11:22:29+00:00",
@@ -112,6 +116,10 @@
       "source_sha256": "ba791c08f634b795e5a58496bc3ff68d85510919b26eca7d9654952d378c1967",
       "translated_at": "2026-10-17T17:20:08-05:00",
       "note": "baselined from pre-existing hand-maintained translation"
+    },
+    "posts/_index.en.md": {
+      "source_sha256": "ce7a38177bd3e3de4da17e88176dba7637858104a04cfae3eb88b964528dc920",
+      "translated_at": "2026-11-30T13:10:25+00:00"
     },
     "subscribe.en.md": {
       "source_sha256": "769e2342c21cfee9a10b6f15e0231f071c782a413e9e382e15eda17ceb84a43c",
