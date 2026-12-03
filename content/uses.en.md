@@ -9,7 +9,7 @@ What I use. Nothing here is sponsored.
 
 ## Technology
 
-Laptop on a dock: bigger monitor, keyboard, mouse.
+Laptop on a dock: bigger monitor, keyboard, trackball.
 
 ### MacBook Air M2, 2022
 
@@ -34,6 +34,11 @@ Laptop on a dock: bigger monitor, keyboard, mouse.
                                   Disk:  1.81 TiB - apfs
                                   Locale: en_US.UTF-8
 ```
+
+### Peripherals
+
+- **Keyboard**: Kinesis Advantage360, brown switches
+- **Trackball**: Kensington SlimBlade Pro
 
 ### iPhone 15 Pro
 
