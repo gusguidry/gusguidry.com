@@ -97,8 +97,8 @@ front-all = "all posts"
 
 # Reading time (pluralized table must be last)
 [reading-time]
-one = "One-minute read"
-other = "{{ .Count }}-minute read"
+one = "You should be able to read this in one minute."
+other = "You should be able to read this in {{ .Count }} minutes."
 
 [word-count-unit]
 one = "word"
