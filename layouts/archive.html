@@ -15,7 +15,7 @@
         {{ if .Description }}<p class="post-list-desc">{{ .Description }}</p>{{ end }}
       </div>
       <div class="post-list-meta">
-        {{ if not .Date.IsZero }}<time>{{ time.Format "Jan 2" .Date }}</time>{{ end }}
+        {{ if not .Date.IsZero }}<time>{{ .Date.Format "2006-01-02" }}</time>{{ end }}
       </div>
     </li>
     {{- end -}}
