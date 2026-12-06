@@ -4,7 +4,7 @@
     {{ with .Params.bluf | default .Description }}<p class="post-list-desc">{{ . }}</p>{{ end }}
   </div>
   <div class="post-list-meta">
-    {{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>{{ if .IsPage }} · {{ end }}{{ end }}{{ if .IsPage }}{{ .WordCount }} {{ T "word-count-unit" .WordCount }}{{ end }}
+    {{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>{{ if .IsPage }} · {{ end }}{{ end }}{{ if .IsPage }}{{ .WordCount }} {{ T "word-count-unit" .WordCount }}{{ end }}
     {{ if .Draft }}<span class="post-list-draft">draft</span>{{ end }}
   </div>
 </li>
