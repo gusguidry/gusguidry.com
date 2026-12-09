@@ -28,6 +28,12 @@ Laptop on a dock: bigger monitor, keyboard, trackball.
 - **Keyboard**: Kinesis Advantage360, brown switches
 - **Trackball**: Kensington SlimBlade Pro
 
+### Audio
+
+- **Microphone**: Shure MV7+
+- **Mic arm**: Elgato Wave Mic Arm LP
+- **Earbuds**: Sennheiser IE 200
+
 ### iPhone 15 Pro
 
 - **OS**: iOS
