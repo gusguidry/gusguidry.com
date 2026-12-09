@@ -9,31 +9,30 @@ What I use. Nothing here is sponsored.
 
 ## Technology
 
-Laptop on a dock: bigger monitor, keyboard, mouse.
+Laptop on a dock: bigger monitor, keyboard, trackball.
 
 ### MacBook Air M2, 2022
 
-```
-                     ..'          gus@macbook
-                 ,xNMM.           -----------
-               .OMMMMo            OS: macOS
-               lMM"               Host: MacBook Air (M2, 2022)
-     .;loddo:.  .olloddol;.       Kernel: Darwin
-   cKMMMMMMMMMMNWMMMMMMMMMM0:     Package manager: brew
- .KMMMMMMMMMMMMMMMMMMMMMMMWd.     Shell: fish
- XMMMMMMMMMMMMMMMMMMMMMMMX.       Display (Color LCD): 2940x1912 @ 2x in 14", 60
-;MMMMMMMMMMMMMMMMMMMMMMMM:        WM: Quartz Compositor [Built-in]
-:MMMMMMMMMMMMMMMMMMMMMMMM:        WM Theme: Multicolor (Dark)
-.MMMMMMMMMMMMMMMMMMMMMMMMX.       Font: .AppleSystemUIFont [System], Helvetica [User]
- kMMMMMMMMMMMMMMMMMMMMMMMMWd.     Cursor: Fill - Black, Outline - White (32px)
- 'XMMMMMMMMMMMMMMMMMMMMMMMMMMk    Terminal: iTerm2
-  'XMMMMMMMMMMMMMMMMMMMMMMMMK.    Terminal Font: JetBrainsMonoNLNF-Regular
-    kMMMMMMMMMMMMMMMMMMMMMMd      CPU: Apple M2 (8) @ 3.50 GHz
-     ;KMMMMMMMWXXWMMMMMMMk.       GPU: Apple M2 (10) @ 1.40 GHz [Integrated]
-       "cooc*"    "*coo'"         Memory: 24.00 GiB
-                                  Disk:  1.81 TiB - apfs
-                                  Locale: en_US.UTF-8
-```
+- **Chip**: Apple M2, 8-core CPU, 10-core GPU
+- **Memory**: 24 GB
+- **Storage**: 2 TB
+- **Display**: 13.6" Liquid Retina, 2560 × 1664
+- **OS**: macOS
+- **Shell**: fish
+- **Terminal**: iTerm2
+- **Terminal font**: JetBrains Mono NL Nerd Font
+- **Packages**: Homebrew
+
+### Peripherals
+
+- **Keyboard**: Kinesis Advantage360, brown switches
+- **Trackball**: Kensington SlimBlade Pro
+
+### Audio
+
+- **Microphone**: Shure MV7+
+- **Mic arm**: Elgato Wave Mic Arm LP
+- **Earbuds**: Sennheiser IE 200
 
 ### iPhone 15 Pro
 
