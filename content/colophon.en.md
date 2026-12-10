@@ -4,7 +4,7 @@ title: "Colophon"
 
 Built with [Hugo](https://gohugo.io). Markdown and a build step. No framework, no CMS, no database.
 
-Search: [Pagefind](https://pagefind.app), built at compile time. No server.
+Search: Hugo's own built-in search, indexed at build time. No server, no extra tools.
 
 Theme: hand-written. Vanilla CSS, a little vanilla JavaScript. There's also a citation generator (APA, MLA, Chicago). It exists to mock people who want one.
 

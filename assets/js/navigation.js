@@ -5,8 +5,6 @@
 
   if (!searchBtn || !searchPanel || !themeBtn) return;
 
-  var searchInitialized = false;
-
   function closePanel(btn, panel) {
     panel.classList.add('collapsed');
     btn.setAttribute('aria-expanded', 'false');
@@ -24,55 +22,57 @@
     else closePanel(btn, panel);
   }
 
-  // Search
+  // Search: Hugo's built-in client, loaded on first open. Each language gets its own client and index.
+  var input = document.getElementById('search-input');
+  var statusEl = document.getElementById('search-status');
+  var list = document.getElementById('search-results');
+  var clientPromise;
+
+  function getClient() {
+    if (!clientPromise) {
+      clientPromise = import(input.dataset.searchClient).then(function (m) {
+        var c = m.createSearch();
+        return c.init().then(function () { return c; });
+      });
+    }
+    return clientPromise;
+  }
+
+  function render(results) {
+    list.textContent = '';
+    statusEl.textContent = results.length ? '' : input.dataset.noResults;
+    results.forEach(function (r) {
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = r.url;
+      a.textContent = r.title;
+      li.appendChild(a);
+      if (r.snippet) {
+        var p = document.createElement('p');
+        p.textContent = r.snippet;
+        li.appendChild(p);
+      }
+      list.appendChild(li);
+    });
+  }
+
   searchBtn.addEventListener('click', function () {
     togglePanel(searchBtn, searchPanel);
-
-    if (!searchPanel.classList.contains('collapsed') && !searchInitialized) {
-      searchInitialized = true;
-      var lang = document.documentElement.getAttribute('lang') || 'en';
-      var isJa = lang === 'ja';
-      var script = document.createElement('script');
-      script.src = '/pagefind/pagefind-ui.js';
-      script.onload = function () {
-        new PagefindUI({
-          element: '#pagefind-search',
-          showImages: false,
-          pageSize: 8,
-          resetStyles: true,
-          translations: isJa ? {
-            placeholder: '検索...',
-            clear_search: 'クリア',
-            load_more: 'さらに読み込む',
-            search_label: 'このサイトを検索',
-            filters_label: 'フィルター',
-            zero_results: '「[SEARCH_TERM]」の結果が見つかりません',
-            many_results: '[COUNT] 件の結果',
-            one_result: '[COUNT] 件の結果',
-            alt_search: '「[SEARCH_TERM]」の結果なし。「[DIFFERENT_TERM]」を表示中',
-            searching: '「[SEARCH_TERM]」を検索中…'
-          } : {
-            placeholder: 'Search...',
-            clear_search: 'Clear',
-            load_more: 'Load more results',
-            search_label: 'Search this site',
-            filters_label: 'Filters',
-            zero_results: 'No results for "[SEARCH_TERM]"',
-            many_results: '[COUNT] results for "[SEARCH_TERM]"',
-            one_result: '[COUNT] result for "[SEARCH_TERM]"',
-            alt_search: 'No results for "[SEARCH_TERM]". Showing results for "[DIFFERENT_TERM]" instead',
-            searching: 'Searching for "[SEARCH_TERM]"…'
-          }
-        });
-        var input = document.querySelector('.pagefind-ui__search-input');
-        if (input) input.focus();
-      };
-      document.head.appendChild(script);
-    } else if (!searchPanel.classList.contains('collapsed')) {
-      var input = document.querySelector('.pagefind-ui__search-input');
-      if (input) input.focus();
+    if (input && !searchPanel.classList.contains('collapsed')) {
+      getClient();
+      input.focus();
     }
   });
+
+  if (input) {
+    input.addEventListener('input', function () {
+      var q = input.value;
+      if (!q.trim()) { list.textContent = ''; statusEl.textContent = ''; return; }
+      getClient().then(function (c) { return c.search(q, { limit: 10 }); }).then(function (res) {
+        if (q === input.value) render(res.results); // drop answers to stale queries
+      });
+    });
+  }
 
   // Click outside to close the search panel
   document.addEventListener('click', function (e) {

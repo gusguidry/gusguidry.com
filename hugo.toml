@@ -8,6 +8,12 @@ title = "Gus Guidry"
 uglyURLs = false
 relativeURLs = true
 
+# Built-in search (Hugo 0.172+): index posts and pages, one index per language.
+[search]
+  enable = true
+  [[search.includes]]
+    kind = "page"
+
 [taxonomies]
   category = "categories"
   tag = "tags"
