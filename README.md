@@ -2,16 +2,16 @@
 
 The personal site of Gus Guidry: essays, opinions, and the occasional recipe, in English and Japanese.
 
-Built with [Hugo](https://gohugo.io), searchable with [Pagefind](https://pagefind.app), and deployed to GitHub Pages on every push to `master`.
+Built with [Hugo](https://gohugo.io), searchable with its built-in search, and deployed to GitHub Pages on every push to `master`.
 
 ## Running it locally
 
-```sh
-bun install       # installs Pagefind
-bun run dev       # builds once, indexes search, starts the preview at localhost:1313
-```
+Needs Hugo 0.172.0 or newer (extended). Nothing else.
 
-`bun run build` produces the production site in `public/`.
+```sh
+hugo server       # preview at localhost:1313, search included
+hugo              # production site in public/
+```
 
 ## Found a mistake?
 

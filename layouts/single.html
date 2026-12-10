@@ -21,7 +21,7 @@
 {{ if and (ne .Params.toc false) (strings.Contains .TableOfContents "<li>") }}{{ .TableOfContents }}{{ end }}
 
 <!--Content-->
-<div class="post-body" data-pagefind-body>
+<div class="post-body">
 {{ .Content }}
 </div>
 

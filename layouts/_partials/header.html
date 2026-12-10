@@ -14,6 +14,11 @@
       data-light="{{ T "theme-light" }}" data-dark="{{ T "theme-dark" }}">{{ T "theme-label" }}{{ T "theme-auto" }}</button>
   </nav>
   <div class="search-panel collapsed" id="search-panel">
-    <div id="pagefind-search"></div>
+    {{ with site.SearchClient }}{{ $client := . }}{{ if not hugo.IsDevelopment }}{{ $client = $client | minify | fingerprint }}{{ end }}
+    <input type="search" class="search-input" id="search-input" data-search-client="{{ $client.RelPermalink }}"
+      placeholder="{{ T "search-placeholder" }}" aria-label="{{ T "search-placeholder" }}" data-no-results="{{ T "search-no-results" }}" autocomplete="off">
+    <p class="search-status" id="search-status" aria-live="polite"></p>
+    <ol class="search-results" id="search-results"></ol>
+    {{ end }}
   </div>
 </header>
