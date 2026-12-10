@@ -2,69 +2,61 @@
 isCJKLanguage: true
 draft: false
 title: よくある質問
-description: Gus についてよく訊かれることへの回答。
+description: 誰も訊いていない質問への回答。
 date: 2025-03-09T15:41:54.103Z
 summary: ""
 ---
 
-ここに並んだ質問の大半は、実際には誰にも訊かれていない。だが世界に人間が十分な数いれば、誰かは考えたはずである。このページは、その人たちのためにある。
+大半は誰にも訊かれていない。
 
-## 一般的な質問
+## 一般
 
 > 8月生まれなのか？
 
-いや、9月だ。August という名前は家系の都合である。生まれてからずっとこれを説明し続けているし、今後も続くものと諦めている。
+違う。9月だ。August は家系の名である。
 
 > 誰にちなんだ名前なのか？
 
-曽祖父の Weldon "Gus" August Ploger である。会ったことはない。聞くかぎり、相当な人物だったらしい。私はそれを、彼と私の双方への褒め言葉として受け取ることにしている。
+曽祖父、Weldon "Gus" August Ploger。会ったことはない。相当な人物だったらしい。
 
 > 名字はどう読むのか？
 
-GID-ree、「ギドリー」。ケイジャンの名である。
+GID-ree、「ギドリー」。ケイジャンだ。
 
 > 出身はどこか？
 
-ルイジアナ州ニューオーリンズ。正確には、ニューオーリンズ出身の人間が「それだ」と頷く側のニューオーリンズであって、旅行ブログに載る側ではない。
+ニューオーリンズ。本物のほうだ。旅行ブログのほうではない。
 
 > 妻はいるのか？
 
-いない。だが欲しい。応募は受付中である。これはネタではない。
+いない。募集中。
 
 > 子供はいるのか？
 
-いない。上を参照のこと。
+いない。上を参照。
 
 > 〇〇 Guidry という人と親戚なのか？
 
-ほぼ確実に違う。Guidry はルイジアナで最も多い姓のひとつだ。我々は数が多く、広く散っている。あなたの知る Guidry 氏のご健勝をお祈りする。
+違う。よくある名字だ。
 
-> MBTI（性格診断）は？
+> MBTI は？
 
-INTJ。そこから何を読み取るかはお任せする。私はもう私なりに読み取った。
+INTJ。
 
 > タブか、スペースか？
 
-**タブ**。スペースは道徳的な欠陥である。
+**タブ。** スペースは道徳的な欠陥である。
 
 > Vi か、Emacs か？
 
-**Vi**。Emacs 使いに個人的な恨みはない。ただ、馬が合うとは思えないだけだ。
+**Vi。** 他意はない。
 
 ## お気に入り
 
-### 漫画
+**漫画：** 大友克洋『*AKIRA*』（1982–1990年）。読め。映画では足りない。
 
-大友克洋『**AKIRA**』（1982–1990年）。読んでいないなら、今すぐ直すべき欠落である。映画しか観ていないなら、漫画を読んだあとで、自分がそれまで地下室に住んでいたような気分になるだろう。
+**映画：** 『[*Blade Runner*](https://en.wikipedia.org/wiki/Blade_Runner)』（1982年）。原作も読め。両者は別の問いを立てている。
 
-### 映画
+**ゲーム：** 『[*Knights of the Old Republic II: The Sith Lords*](https://en.wikipedia.org/wiki/Star_Wars_Knights_of_the_Old_Republic_II:_The_Sith_Lords)』（2004年）。スター・ウォーズ関連で何もかも含めて最高。[Kreia](https://en.wikipedia.org/wiki/Kreia)。
 
-リドリー・スコット『[**_Blade Runner_**](https://en.wikipedia.org/wiki/Blade_Runner)』（1982年）。原作である Philip K. Dick の _Do Androids Dream of Electric Sheep?_（邦題『アンドロイドは電気羊の夢を見るか？』、1968年）も好きだ。映画と小説は別の問いを立てている。どちらも時間を使う価値がある。
-
-### ビデオゲーム
-
-『[**_Star Wars Knights of the Old Republic II: The Sith Lords_**](https://en.wikipedia.org/wiki/Star_Wars_Knights_of_the_Old_Republic_II:_The_Sith_Lords)』（2004年）は、スター・ウォーズ作品としても、ビデオゲームとしても史上最高である。物語を取り巻く主題の重さゆえ、現代では決して作られ得ない一本だ。
-
-[Kreia](https://en.wikipedia.org/wiki/Kreia) を愛している。
-
-ここに答えがなかったら、[ご連絡を](/ja/contact/)。
+ここに答えがない？ [連絡先](/ja/contact/)。
