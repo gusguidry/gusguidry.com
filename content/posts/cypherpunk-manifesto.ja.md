@@ -1,4 +1,5 @@
 ---
+bluf: "Eric Hughes、1993年。今も通用するので再掲する。"
 slug: cypherpunk-manifesto
 aliases:
   - "/posts/cypherpunk-manifesto/"

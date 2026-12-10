@@ -1,8 +1,8 @@
 {
   "posts": {
     "cypherpunk-manifesto": {
-      "source_sha256": "10b40e1cd8c63173c5546d44683954ed037d25ccb3e6de610f3edf698db27c08",
-      "translated_at": "2026-10-11T19:05:48-05:00"
+      "source_sha256": "c0636ec40b79d034a35b56454e464e177b53673ef6d7c18039692dc54acea7eb",
+      "translated_at": "2026-12-10T00:58:27+00:00"
     },
     "harsh-but-not-fair-on-silksong": {
       "source_sha256": "e8fa51f116e9ff73c33fb9ccf8c791dc2d37b3c969cef54184b42a9ac706fcf8",
@@ -13,8 +13,8 @@
       "translated_at": "2026-10-18T12:49:56+00:00"
     },
     "read-the-book-first-read-the-manga-first-i-dont-make-the-rules": {
-      "source_sha256": "2da11a42da263a2f383e412743a5418a2b97e9fe4d547fd73e1818dd0f28fe5f",
-      "translated_at": "2026-10-11T19:05:48-05:00"
+      "source_sha256": "618388b5a6dad6a555923bdd068d8531063e06329cda0570691ab5941c951280",
+      "translated_at": "2026-12-10T00:58:27+00:00"
     },
     "rimworld-2-is-coming-probably": {
       "source_sha256": "0ff34a82e2cf8f7485281563e417ff8eedb8df139e79daa66c3a3837d49a5886",
@@ -24,9 +24,8 @@
   },
   "pages": {
     "_index.en.md": {
-      "source_sha256": "5317ca0a3bd9d4169df8ae6099edb168f7563e241f38c108541b61fb3203d7dc",
-      "translated_at": "2026-10-19T11:22:29+00:00",
-      "note": "verified in sync with current English; no retranslation needed"
+      "source_sha256": "23889700ace8f140a2bba3c0b1358f540c92c2e1d878f775db4b917a02ec93d8",
+      "translated_at": "2026-12-10T00:58:27+00:00"
     },
     "about.en.md": {
       "source_sha256": "6db85be6adb4463aac15ba8f882d735c26f380e371c1a12520aaeb355b864465",
@@ -100,8 +99,8 @@
       "note": "baselined from pre-existing hand-maintained translation"
     },
     "faq.en.md": {
-      "source_sha256": "ee117f946609e1f71ef73dd72bc2e69998f9d245a441ca1f0f12c5a08f1d3829",
-      "translated_at": "2026-10-17T17:20:08-05:00"
+      "source_sha256": "d9bfb0b4b281066ce432c756bae0f84ba3ad32b386d88bbff5bb8cb723e1fbb3",
+      "translated_at": "2026-12-10T00:58:27+00:00"
     },
     "latest.en.md": {
       "source_sha256": "95bbc1dbf7ff9c96f759517285acc93afb205c3a56eb037c66f521daa7ac6d81",

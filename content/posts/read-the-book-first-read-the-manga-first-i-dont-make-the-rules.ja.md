@@ -1,4 +1,5 @@
 ---
+bluf: "まず原作を読め。言い訳はもう通らない。"
 slug: read-the-book-first
 aliases:
   - "/posts/read-the-book-first-read-the-manga-first-i-dont-make-the-rules/"
