@@ -1,4 +1,5 @@
 ---
+bluf: "Hollow Knight は苛烈だが公正だった。Silksong は、ただ苛烈なだけだ。"
 slug: harsh-but-not-fair
 aliases:
   - "/posts/harsh-but-not-fair-on-silksong/"

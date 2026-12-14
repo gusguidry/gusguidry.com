@@ -3,18 +3,18 @@ isCJKLanguage: true
 title: "コロフォン"
 ---
 
-このサイトはGoで書かれた静的サイトジェネレーター、[Hugo](https://gohugo.io)で構築されています。JavaScriptフレームワークなし。CMSなし。データベースなし。マークダウンファイルとビルドステップだけです。検索もHugoの組み込み機能で、インデックスはビルド時に作られます — サーバーも追加ツールも不要です。
+[Hugo](https://gohugo.io)で構築。Markdownとビルド一回。フレームワークなし、CMSなし、データベースなし。
 
-テーマは手作り — インターネットからダウンロードしたテンプレートなし、Bootstrapなし、Tailwindなし。スタイルは3つのバニラCSSファイルに分かれており、合計約1,700行です。クリップボードへのコピー、ナビゲーション、そして自動引用生成機能（APA、MLA、シカゴ）のために、少量のバニラJavaScriptを使っています。この引用機能は主に、出典を寄越せとうるさい連中をからかうために存在しています。
+検索：Hugo組み込みの検索。インデックスはビルド時に生成。サーバーなし、追加ツールなし。
 
-見出しも本文もガラモンド系: 見出しとマストヘッドには[Cormorant Garamond](https://fonts.google.com/specimen/Cormorant+Garamond)、本文には[EB Garamond](https://fonts.google.com/specimen/EB+Garamond)を使用し、どちらもGoogle Fontsから配信しています。全体を通して本物のスモールキャップスとオールドスタイル数字を使い、各記事の冒頭にはドロップキャップ、脚注は数字ではなく活字の短剣符（ダガー）でマークしています。コードのハイライトは、昼間はPygmentsの「friendly」テーマ、夜間は[Gruvbox](https://github.com/morhetz/gruvbox)パレットです。ダークモードはシステム設定または手動切り替えに対応しています。
+テーマ：手書き。バニラCSSと、少しのバニラJavaScript。引用生成機能（APA、MLA、シカゴ）もある。引用を欲しがる人をおちょくるためだけに存在している。
 
-このサイトは[IndieWeb](https://indieweb.org)に参加しています。ウェブメンションは[webmention.io](https://webmention.io)によって処理されています。
+書体：[Cormorant Garamond](https://fonts.google.com/specimen/Cormorant+Garamond)と[EB Garamond](https://fonts.google.com/specimen/EB+Garamond)。
 
-ソースは[GitHub](https://github.com/gusguidry)にあります。ライセンスは、あなたがこれを読んでいる時点での私の気分によります。現時点では、コードが[MIT](https://github.com/gusguidry/gusguidry.com/blob/master/LICENSE)、文章が[CC BY-NC-SA 4.0](https://github.com/gusguidry/gusguidry.com/blob/master/CONTENT-LICENSE.md)です。
+[IndieWeb](https://indieweb.org)：ウェブメンションは[webmention.io](https://webmention.io)経由。
 
-このサイトは静的にホストされています。追跡しません。クッキーなし、アナリティクスなし、広告ネットワークなし。何かが壊れていたら、たぶん私が壊しました。
+ソース：[GitHub](https://github.com/gusguidry)。コードは[MIT](https://github.com/gusguidry/gusguidry.com/blob/master/LICENSE)、文章は[CC BY-NC-SA 4.0](https://github.com/gusguidry/gusguidry.com/blob/master/CONTENT-LICENSE.md)。
 
----
+追跡なし。クッキーなし。アナリティクスなし。
 
-*コロフォンとは、古い本の巻末にある、その本がどのように作られたかを説明するノートです。これがそれです。*
+何か壊れていたら、壊したのは私だ。
