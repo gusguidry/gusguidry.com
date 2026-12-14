@@ -5,8 +5,8 @@
       "translated_at": "2026-12-10T00:58:27+00:00"
     },
     "harsh-but-not-fair-on-silksong": {
-      "source_sha256": "e8fa51f116e9ff73c33fb9ccf8c791dc2d37b3c969cef54184b42a9ac706fcf8",
-      "translated_at": "2026-11-02T12:09:26+00:00"
+      "source_sha256": "5995b6b65fd02afc754ee0bef323539ab2f6b695a32a09c6224ca68acab8c463",
+      "translated_at": "2026-12-14T13:00:00+00:00"
     },
     "meat-is-mid": {
       "source_sha256": "2e032026973cb61cc07ae3c4a77a4cc3cd97e5cb56f32b505e226dc001d55fef",
@@ -17,9 +17,8 @@
       "translated_at": "2026-12-10T00:58:27+00:00"
     },
     "rimworld-2-is-coming-probably": {
-      "source_sha256": "0ff34a82e2cf8f7485281563e417ff8eedb8df139e79daa66c3a3837d49a5886",
-      "translated_at": "2026-10-19T11:22:29+00:00",
-      "note": "verified in sync with current English; no retranslation needed"
+      "source_sha256": "9eea8063c1aae35d5d348053a9937d5967676c09a59f8f6f7e88043839c86403",
+      "translated_at": "2026-12-14T13:00:00+00:00"
     }
   },
   "pages": {
@@ -28,9 +27,8 @@
       "translated_at": "2026-12-10T00:58:27+00:00"
     },
     "about.en.md": {
-      "source_sha256": "6db85be6adb4463aac15ba8f882d735c26f380e371c1a12520aaeb355b864465",
-      "translated_at": "2026-10-19T11:22:29+00:00",
-      "note": "verified in sync with current English; no retranslation needed"
+      "source_sha256": "b01731cfb6ffec39bc05d5801a8f9a929274bb901113d1057775f8e0b182c568",
+      "translated_at": "2026-12-14T13:00:00+00:00"
     },
     "archive.en.md": {
       "source_sha256": "b33b3a66fb0eb9d3281ef90b0256873e8bfbf0d8e068ae00277dedc132646839",
@@ -90,8 +88,8 @@
       "translated_at": "2026-11-23T13:15:50+00:00"
     },
     "colophon.en.md": {
-      "source_sha256": "916aff4d118ba05a17d12f58dabecae265629ec040cdbddfb1bfbd13c4cbae34",
-      "translated_at": "2026-10-19T11:22:29+00:00"
+      "source_sha256": "ea3c901983aa805c9f9ce9ab7d38b3c9ef9cf72fff0a6fe69e4d0d626711e9ae",
+      "translated_at": "2026-12-14T13:00:00+00:00"
     },
     "contact.en.md": {
       "source_sha256": "8dbb96e748cf71706668f4f368c4057b04e8588b20cae89616843d5276925d47",

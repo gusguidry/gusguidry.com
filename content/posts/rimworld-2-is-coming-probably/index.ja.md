@@ -1,4 +1,5 @@
 ---
+bluf: "Ludeon はエンジンを載せ替え、DLC は出さなかった。RimWorld 2 は来る。"
 slug: rimworld-2
 aliases:
   - "/posts/rimworld-2-is-coming-probably/"
