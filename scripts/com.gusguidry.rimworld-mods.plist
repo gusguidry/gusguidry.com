@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Daily RimWorld mod sync. Runs from a dedicated clone so it never touches the
+     working copy. Install: see the header of scripts/rimworld-mods.py, or
+       git clone <repo> ~/.local/share/gusguidry-mods-sync
+       cp this file ~/Library/LaunchAgents/ as is
+       launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.gusguidry.rimworld-mods.plist
+     A run missed while the Mac sleeps happens on wake. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.gusguidry.rimworld-mods</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/sh</string><string>-c</string>
+    <string>cd "$HOME/.local/share/gusguidry-mods-sync" &amp;&amp; git pull -q --ff-only &amp;&amp; /usr/bin/python3 scripts/rimworld-mods.py --commit</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict><key>Hour</key><integer>4</integer><key>Minute</key><integer>0</integer></dict>
+  <key>StandardOutPath</key><string>/tmp/rimworld-mods.log</string>
+  <key>StandardErrorPath</key><string>/tmp/rimworld-mods.log</string>
+</dict>
+</plist>
