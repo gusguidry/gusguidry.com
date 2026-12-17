@@ -1,5 +1,5 @@
 {{- /* My active RimWorld mods, from data/rimworld_mods.json (synced daily by scripts/rimworld-mods.py). */ -}}
-{{- with site.Data.rimworld_mods -}}
+{{- with hugo.Data.rimworld_mods -}}
 <p class="mods-meta">RimWorld {{ .gameVersion }} · {{ len .mods }} mods · synced <time datetime="{{ .updated }}">{{ .updated }}</time></p>
 {{ with .dlc }}
 <h2 id="dlc">DLC</h2>
