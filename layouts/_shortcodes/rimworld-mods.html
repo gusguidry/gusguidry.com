@@ -1,0 +1,16 @@
+{{- /* My active RimWorld mods, from data/rimworld_mods.json (synced daily by scripts/rimworld-mods.py). */ -}}
+{{- with site.Data.rimworld_mods -}}
+<p class="mods-meta">RimWorld {{ .gameVersion }} · {{ len .mods }} mods · synced <time datetime="{{ .updated }}">{{ .updated }}</time></p>
+{{ with .dlc }}
+<h2 id="dlc">DLC</h2>
+<p>{{ delimit . ", " }}</p>
+{{ end }}
+<h2 id="mods">Mods, in load order</h2>
+<ol class="mod-list">
+{{- range .mods }}
+  <li>{{ if .workshopId }}<a href="https://steamcommunity.com/sharedfiles/filedetails/?id={{ .workshopId }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}{{ with .author }} <span class="mod-author">by {{ . }}</span>{{ end }}</li>
+{{- end }}
+</ol>
+{{- else -}}
+{{- warnf "rimworld-mods: data/rimworld_mods.json missing" -}}
+{{- end -}}

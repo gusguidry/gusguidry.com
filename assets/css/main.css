@@ -92,7 +92,7 @@ pre { overflow: auto; }
 /* Mono label voice: nav, dates, counters, captions */
 .site-nav, .breadcrumb, .metadata, .post-list-meta, .post-list-item::before, .post-nav,
 .front-all, .page-updated, .post-reply, .copyright, .footer-nav-group h4, figcaption,
-.taxonomy-count, .archive-year, .bluf-label {
+.taxonomy-count, .archive-year, .bluf-label, .mods-meta, .mod-author {
 	font-family: var(--font-mono);
 	letter-spacing: 0.02em;
 }
@@ -157,6 +157,8 @@ th { border-bottom: 2px solid var(--rule); font-weight: 600; }
 /* --- End of post --- */
 .post-reply { font-size: 0.85rem; margin: 2.5rem 0 1rem; }
 .page-updated { font-size: 0.75rem; color: var(--ink-faint); margin-top: 3rem; }
+.mods-meta { font-size: 0.75rem; color: var(--ink-faint); }
+.mod-author { font-size: 0.75rem; color: var(--ink-faint); }
 .post-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; margin: 3rem 0 2rem; padding-top: 1rem; border-top: 3px solid var(--rule); font-size: 0.78rem; text-transform: uppercase; }
 .post-nav-btn { background: none; border: 0; padding: 0.25rem 0; font: inherit; text-transform: inherit; letter-spacing: inherit; color: var(--ink); text-decoration: none; cursor: pointer; }
 .post-nav-btn:hover { text-decoration: underline; text-underline-offset: 3px; }
