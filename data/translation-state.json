@@ -92,9 +92,8 @@
       "translated_at": "2026-12-14T13:00:00+00:00"
     },
     "contact.en.md": {
-      "source_sha256": "8dbb96e748cf71706668f4f368c4057b04e8588b20cae89616843d5276925d47",
-      "translated_at": "2026-10-17T17:20:08-05:00",
-      "note": "baselined from pre-existing hand-maintained translation"
+      "source_sha256": "ba27a63a354bb0e37defe37509ea93ade03c83aeeed1e30586051e8f77b95f2a",
+      "translated_at": "2026-12-21T13:00:00+00:00"
     },
     "faq.en.md": {
       "source_sha256": "d9bfb0b4b281066ce432c756bae0f84ba3ad32b386d88bbff5bb8cb723e1fbb3",
@@ -105,9 +104,8 @@
       "translated_at": "2026-11-30T13:10:25+00:00"
     },
     "links.en.md": {
-      "source_sha256": "ff49620cd8a7ea16cf99e5fb613078a5dc9817dca27cb8a3add17997d3b16173",
-      "translated_at": "2026-10-19T11:22:29+00:00",
-      "note": "verified in sync with current English; no retranslation needed"
+      "source_sha256": "22f1ecf83ba60379fad63472ab14443e40c92ca94adaf9c95d53b59011bda0b1",
+      "translated_at": "2026-12-21T13:00:00+00:00"
     },
     "now.en.md": {
       "source_sha256": "ba791c08f634b795e5a58496bc3ff68d85510919b26eca7d9654952d378c1967",
