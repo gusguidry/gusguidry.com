@@ -4,21 +4,15 @@ draft: false
 title: 連絡先
 ---
 
-ここで読んだことについて何か言いたいことがあれば ― あるいは、ここで読んだこととは関係のない、連絡を取るちゃんとした理由があれば ― 私に連絡してください。以下がその方法です。嬉しさの度合いが高い順に並べてあります。
-
-営業目的の方へ：お元気で。本気でそう思っています。メールはご遠慮ください。
-
 ## メール
 
-[gus@gusguidry.com](mailto:gus@gusguidry.com)
+[gus@gusguidry.com](mailto:gus@gusguidry.com)。全部読みます。返信するのは一部です。
 
-これが一番好ましい方法です。すべて目を通しています。返信する価値があるものには返信します。
+営業の方：お断りします。
 
-## VCard
+## vCard
 
-連絡先アプリにそのまま保存できる形式が欲しい方のために、vCardを用意しました ― 1995年に生まれて、なぜか今でも完璧に機能しているこの形式に詰め込んであります。
-
-[vCardをダウンロード](/gusguidry.vcf)するか、スマートフォンをお使いでダウンロードボタンすら面倒なら、QRコードをスキャンしてください。
+[ダウンロード](/gusguidry.vcf)、またはスキャン：
 
 {{< qr level="low" scale=2 alt="August GuidryのvCardのQRコード" >}}
 BEGIN:VCARD
@@ -35,7 +29,7 @@ END:VCARD
 
 ## PGP
 
-暗号化したものを送りたい方は、その判断を無条件に支持します。
+なんでも暗号化してどうぞ。
 
 ```sh
 curl -sL https://gusguidry.com/gusguidry.gpg | gpg --import
